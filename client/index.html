@@ -1,0 +1,14 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Taktik FPS</title>
+<style>body{margin:0;overflow:hidden;background:#0b0f12;color:#e8e4d8;font:15px system-ui}
+#code{position:relative;z-index:2;user-select:text;cursor:text;background:#fff;color:#000;text-align:center}
+#menu{z-index:1;position:fixed;inset:0;display:grid;place-content:center;gap:8px;text-align:center;background:#0b0f12d9}
+button,input,select{font:inherit;padding:9px 18px;background:#1b242a;color:inherit;border:1px solid #c8933a}
+.hud{position:fixed;pointer-events:none;text-shadow:0 1px 3px #000;white-space:pre-line}
+#top{top:10px;width:100%;text-align:center}#hp{bottom:15px;left:20px;font-size:24px}#feed{top:10px;right:15px}#x{top:50%;left:50%;translate:-50% -50%;font-size:22px}#info{white-space:pre-line}</style>
+<div class="hud" id="top"></div><div class="hud" id="hp"></div><div class="hud" id="feed"></div><div class="hud" id="x">+</div>
+<div id="menu"><h1>TAKTİK FPS</h1><div id="info">Bağlanıyor…</div>
+<button id="create">Oda kur</button><input id="code" type="text" placeholder="Oda kodunu yaz" autocomplete="off" spellcheck="false"><button id="join">Katıl</button>
+<label>Harita (kurucu) <select id="map"></select></label><label>Ana silah <select id="load"></select></label>
+<button id="team">Takım değiştir</button><button id="start">Maçı başlat (kurucu)</button><button id="play">Oyuna gir</button>
+<small>WASD · Shift koş · C eğil · Boşluk zıpla · 1/2 silah · R şarjör · Esc menü</small></div>
+<script type="module" src="/game.js"></script>
